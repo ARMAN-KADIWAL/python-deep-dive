@@ -2,14 +2,14 @@
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="94 lab folders" src="https://img.shields.io/badge/Lab_folders-94%2F94-238636?style=for-the-badge" />
+  <img alt="95 lab folders" src="https://img.shields.io/badge/Lab_folders-95-238636?style=for-the-badge" />
   <img alt="Software engineering" src="https://img.shields.io/badge/Focus-Software_Engineering-6E56CF?style=for-the-badge" />
   <a href="https://github.com/ARMAN-KADIWAL/python-deep-dive/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/Validation-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
 </p>
 
 A hands-on Python learning portfolio based on lab work at Al Nafi International College, covering fundamentals, automation, data engineering, web development, networking, software design and a full-stack capstone.
 
-**94 lab folders · Labs 6–100 · 12 learning paths.** Lab 30 is intentionally excluded because it was not part of the supplied curriculum. This is a consolidated learning portfolio, not a claim of official course certification or production readiness.
+**95 lab folders · Lab 2 and Labs 6–100 · 12 learning paths.** Lab 30 is intentionally excluded because it was not part of the supplied curriculum. This is a consolidated learning portfolio, not a claim of official course certification or production readiness.
 
 [Explore the labs](#complete-lab-index) · [Featured projects](#featured-projects) · [Run the code](#getting-started) · [Verification & evidence](#verification-and-evidence)
 
@@ -29,6 +29,10 @@ A hands-on Python learning portfolio based on lab work at Al Nafi International 
 | [Lab 99 — Typed sales processing](Lab%2099/) | Type annotations, generic repositories, Decimal arithmetic and validation |
 | [Lab 100 — Task manager capstone](Lab%20100/) | Flask, SQLAlchemy, login, task CRUD and isolated database tests |
 
+## Additional foundational exercise
+
+- [Lab 2 — Working with Variables and Data Types](Lab%202/) — newly supplied lab numbering; overlaps with Lab 6 and is kept separately to preserve both versions.
+
 ## Learning roadmap
 
 | Learning path | Lab numbers | Folders |
@@ -45,7 +49,8 @@ A hands-on Python learning portfolio based on lab work at Al Nafi International 
 | Code quality, design patterns & refactoring | 90–94 | 5 |
 | Modern Python, performance & static typing | 95–99 | 5 |
 | Full-stack capstone | 100 | 1 |
-| **Total** | **6–100 (excluding 30)** | **94** |
+| Additional foundational exercise | 2 | 1 |
+| **Total** | **2 and 6–100 (excluding 30)** | **95** |
 
 ## Complete lab index
 
@@ -221,6 +226,7 @@ Expand a learning path to navigate directly to any lab. Existing numbered folder
 
 ```text
 python-deep-dive/
+├── Lab 2/                # Additional foundational exercise
 ├── Lab 6/ … Lab 29/       # Fundamentals
 ├── Lab 31/ … Lab 100/    # Remaining lab folders
 ├── .github/workflows/    # Automated validation
@@ -260,7 +266,8 @@ Open `http://127.0.0.1:5000` for the local capstone demonstration. In Windows Po
 
 | Check | Recorded result |
 |---|---|
-| Repository inventory | All 94 required lab folders present |
+| Repository inventory | 94 original lab folders retained; additional Lab 2 present |
+| Lab 2 | Syntax, all 15 expected output lines and expected ValueError verified (Python 3.13.5) |
 | Selected later labs: 64, 83–90, 92, 98–100 | 88 Python files passed syntax checks; selected functional checks passed |
 | Lab 98 static typing | mypy: 7 source files, no issues |
 | Lab 99 static typing | mypy: 7 source files, no issues; 6 unit tests passed |
